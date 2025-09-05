@@ -1,0 +1,29 @@
+# Ignorar todas as pastas principais do projeto
+backend/
+frontend/
+sistema-base/
+bpfront/
+
+# Manter apenas estes arquivos/pastas na raiz:
+# - CLAUDE.md
+# - ROADMAP_DESENVOLVIMENTO.md  
+# - docs/
+
+# Arquivos temporários e de sistema
+.DS_Store
+Thumbs.db
+*.tmp
+*.temp
+
+# Logs
+*.log
+
+# Arquivos de IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Arquivos de backup
+*.bak
+*.backup

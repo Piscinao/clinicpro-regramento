@@ -1,0 +1,29 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(/C:\\Users\\h101209\\Documents\\Projeto-Clinic-Pro\\frontend\\clinicpro-front\\src\\app/**)",
+      "Read(/C:\\Users\\h101209\\Documents\\Projeto-Clinic-Pro\\frontend\\clinicpro-front\\src\\components\\layout/**)",
+      "Read(/C:\\Users\\h101209\\Documents\\Projeto-Clinic-Pro\\frontend\\clinicpro-front\\src\\app\\pacientes\\[id]\\prontuario/**)",
+      "Read(/C:\\Users\\h101209\\Documents\\Projeto-Clinic-Pro\\frontend\\clinicpro-front\\src/**)",
+      "Read(/C:\\Users\\h101209\\Documents\\Projeto-Clinic-Pro/**)",
+      "Read(/C:\\Users\\h101209\\Documents\\Projeto-Clinic-Pro\\backend\\src\\main\\kotlin\\br\\com\\clinicpro\\domain\\model/**)",
+      "Read(/C:\\Users\\h101209\\Documents\\Projeto-Clinic-Pro\\backend\\src\\main\\kotlin\\br\\com\\clinicpro\\domain\\model/**)",
+      "Read(/C:\\Users\\h101209\\Documents\\Projeto-Clinic-Pro\\backend/**)",
+      "Read(/C:\\Users\\h101209\\Documents\\Projeto-Clinic-Pro\\backend\\src\\main\\kotlin\\br\\com\\clinicpro\\application\\service/**)",
+      "Read(/C:\\Users\\h101209\\Documents\\Projeto-Clinic-Pro\\backend\\src\\main\\kotlin\\br\\com\\clinicpro\\application\\service/**)",
+      "Read(/C:\\Users\\h101209\\Documents\\Projeto-Clinic-Pro\\backend\\src\\main\\kotlin\\br\\com\\clinicpro\\application\\service/**)",
+      "Read(/C:\\Users\\h101209\\Documents\\Projeto-Clinic-Pro\\backend\\src\\main\\kotlin\\br\\com\\clinicpro\\application\\service/**)",
+      "Read(/C:\\Users\\h101209\\Documents\\Projeto-Clinic-Pro\\backend\\src\\main\\kotlin\\br\\com\\clinicpro\\application\\service/**)",
+      "Read(/C:\\Users\\h101209\\Documents\\Projeto-Clinic-Pro\\backend\\src\\main\\kotlin\\br\\com\\clinicpro\\application\\service/**)",
+      "Read(/C:\\Users\\h101209\\Documents\\Projeto-Clinic-Pro\\backend\\src\\main\\kotlin\\br\\com\\clinicpro\\application\\exception/**)",
+      "Read(/C:\\Users\\h101209\\Documents\\Projeto-Clinic-Pro\\backend\\src\\main\\kotlin\\br\\com\\clinicpro\\domain\\repository/**)",
+      "Read(/C:\\Users\\h101209\\Documents\\Projeto-Clinic-Pro\\backend\\src\\main\\kotlin\\br\\com\\clinicpro\\domain\\repository/**)",
+      "Bash(find:*)",
+      "Bash(./gradlew:*)",
+      "Bash(gradle:*)",
+      "Bash(psql:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
